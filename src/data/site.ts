@@ -4,10 +4,8 @@ export const WHATSAPP_NUMBER = '919634895056';
 
 export const INSTAGRAM_URL = 'https://instagram.com/thehillaashray';
 
-export function stayInquiryLink(stayName: string): string {
-  return waLink(
-      `Hello! I'd like to check availability for ${stayName} in Nainital.`
-  );
+export function waLink(message: string): string {
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
 export const AVAILABILITY_MESSAGE =
