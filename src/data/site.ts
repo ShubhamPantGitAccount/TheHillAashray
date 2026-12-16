@@ -1,11 +1,13 @@
-export const PHONE_DISPLAY = '+91 98765 43210';
+export const PHONE_DISPLAY = '+91 9634895056';
 
-export const WHATSAPP_NUMBER = '919876543210';
+export const WHATSAPP_NUMBER = '919634895056';
 
 export const INSTAGRAM_URL = 'https://instagram.com/thehillaashray';
 
-export function waLink(message: string): string {
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+export function stayInquiryLink(stayName: string): string {
+  return waLink(
+      `Hello! I'd like to check availability for ${stayName} in Nainital.`
+  );
 }
 
 export const AVAILABILITY_MESSAGE =
@@ -22,13 +24,13 @@ export interface GalleryImage {
 
 export const GALLERY_IMAGES: GalleryImage[] = [
   {
-    src: 'https://images.pexels.com/photos/32126841/pexels-photo-32126841.jpeg?auto=compress&cs=tinysrgb&w=900',
+    src: '/gallery/External.png',
     alt: 'Mountain views and terraced slopes near the stay',
     category: 'views',
     tall: true,
   },
   {
-    src: 'https://images.pexels.com/photos/19737829/pexels-photo-19737829.jpeg?auto=compress&cs=tinysrgb&w=900',
+    src: '/gallery/Glass.JPG',
     alt: 'Cozy bedroom with a large bed and mountain view at The Hill Aashray',
     category: 'hill-aashray',
   },

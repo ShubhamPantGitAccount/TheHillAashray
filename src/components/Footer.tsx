@@ -47,7 +47,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href={`tel:+${'919876543210'}`}
+                  href={`tel:+${'919634895056'}`}
                   className="inline-flex items-center gap-2 transition-colors hover:text-sand-300"
                 >
                   <Phone className="h-4 w-4" />

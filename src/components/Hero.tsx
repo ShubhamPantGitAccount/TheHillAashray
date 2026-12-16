@@ -2,7 +2,7 @@ import { ChevronDown, MapPin } from 'lucide-react';
 import { AVAILABILITY_MESSAGE, waLink } from '../data/site';
 
 const HERO_DOCUMENT =
-  '/Untitled_design_(1).pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH';
+  '/Backdrop.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH';
 
 export function Hero() {
   return (
